@@ -22,9 +22,10 @@ Prototipo de sistema distribuido para gestión y monitoreo de zonas de parqueo e
 
 Abre una terminal en la carpeta raíz del proyecto y ejecuta cada componente indicando explícitamente `host` y los puertos correspondientes:
 
-### 1. Servidor Central
+###1. Servidor Central
 ```bash
 python -m central.servidor --host 0.0.0.0 --port-garitas 5000 --port-admin 5001 --port-udp 6000 --perdida 0.0
+
 ###2. Garitas
 python -m garita.simulador --host 127.0.0.1 --port-tcp 5000 --port-udp 6000 --garita G1 --zona A --tasa 15
 python -m garita.simulador --host 127.0.0.1 --port-tcp 5000 --port-udp 6000 --garita G2 --zona B --tasa 15
